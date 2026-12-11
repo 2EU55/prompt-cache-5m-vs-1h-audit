@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-11",
+  "source": "https://jvlangai.com/alive?utm_source=github_pages&utm_campaign=g1030-20",
+  "methodology": "Automated daily probe of 775 public LLM API relays + Anthropic/OpenRouter Prompt Cache TTL billing audit",
+  "summary": {
+    "monitoredRelays": 775,
+    "onlineRelays": 360,
+    "survivalRatePct": 46.5,
+    "newlyDownThisWeek": 2,
+    "down3DaysPlusWarning": 413,
+    "openRouterAgentTokenSharePct": 79,
+    "openRouterAvgAgentTokens": 86200,
+    "cacheMissPenaltyRange": "8x-28x",
+    "anthropic5mWriteMultiplier": 1.25,
+    "anthropic1hWriteMultiplier": 2,
+    "anthropicCacheReadMultiplier": 0.1
+  },
+  "topStableRelaysSample": [
+    {
+      "name": "KFC V50 API",
+      "host": "kfcv50.link",
+      "quotes": 7355,
+      "verifyUrl": "https://jvlangai.com/go/kfcv50-link"
+    },
+    {
+      "name": "数标标API",
+      "host": "api.ai-gaochao.cn",
+      "quotes": 3998,
+      "verifyUrl": "https://jvlangai.com/go/api-ai-gaochao-cn"
+    },
+    {
+      "name": "Apilio",
+      "host": "api.apilio.ai",
+      "quotes": 3008,
+      "verifyUrl": "https://jvlangai.com/go/api-apilio-ai"
+    },
+    {
+      "name": "comfly",
+      "host": "ai.comfly.org",
+      "quotes": 2962,
+      "verifyUrl": "https://jvlangai.com/go/ai-comfly-org"
+    },
+    {
+      "name": "Zhenzhen",
+      "host": "ai.t8star.org",
+      "quotes": 2962,
+      "verifyUrl": "https://jvlangai.com/go/ai-t8star-org"
+    },
+    {
+      "name": "芯算AI",
+      "host": "xinsuanai.com",
+      "quotes": 2521,
+      "verifyUrl": "https://jvlangai.com/go/xinsuanai-com"
+    },
+    {
+      "name": "Yun API",
+      "host": "api.zyai.online",
+      "quotes": 2484,
+      "verifyUrl": "https://jvlangai.com/go/api-zyai-online"
+    },
+    {
+      "name": "中转货源API",
+      "host": "go.sbgpt.site",
+      "quotes": 2344,
+      "verifyUrl": "https://jvlangai.com/go/go-sbgpt-site"
+    }
+  ],
+  "disclaimer": "Partial summary only. Verify live green-light status before top-up at https://jvlangai.com/alive"
+}

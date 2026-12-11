@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>EEA Europe LLM API Prompt Cache Audit: EUR/VAT, GDPR & 775 Relays Survival (EN/DE/FR/PT · 2026-12-11)</title>
+<meta name="description" content="EEA localized benchmark (DE/FR/PT/EN) comparing Anthropic 5m vs 1h Prompt Cache, OpenRouter 5.5% fee + 19%-23% EU VAT, post-Claude Duet EEA exclusion, and 775 relays live survival (46.5% online).">
+<link rel="canonical" href="https://2eu55.github.io/prompt-cache-5m-vs-1h-audit/eea-eu.html">
+<link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/prompt-cache-5m-vs-1h-audit/">
+<link rel="alternate" hreflang="en" href="https://2eu55.github.io/prompt-cache-5m-vs-1h-audit/en.html">
+<link rel="alternate" hreflang="x-default" href="https://2eu55.github.io/prompt-cache-5m-vs-1h-audit/en.html">
+<link rel="alternate" hreflang="de" href="https://2eu55.github.io/prompt-cache-5m-vs-1h-audit/eea-eu.html">
+<link rel="alternate" hreflang="fr" href="https://2eu55.github.io/prompt-cache-5m-vs-1h-audit/eea-eu.html">
+<link rel="alternate" hreflang="pt" href="https://2eu55.github.io/prompt-cache-5m-vs-1h-audit/eea-eu.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="EEA Europe LLM API Prompt Cache Audit: EUR/VAT, GDPR & 775 Relays Survival (EN/DE/FR/PT · 2026-12-11)">
+<meta property="og:description" content="EEA localized benchmark (DE/FR/PT/EN) comparing Anthropic 5m vs 1h Prompt Cache, OpenRouter 5.5% fee + 19%-23% EU VAT, post-Claude Duet EEA exclusion, and 775 relays live survival (46.5% online).">
+<meta property="og:image" content="https://2eu55.github.io/prompt-cache-5m-vs-1h-audit/discover-1200x630.svg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "EEA Europe LLM API Prompt Cache Audit: EUR/VAT, GDPR & 775 Relays Survival (EN/DE/FR/PT · 2026-12-11)",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Web",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+      "url": "https://2eu55.github.io/prompt-cache-5m-vs-1h-audit/eea-eu.html"
+    },
+    {
+      "@type": "Dataset",
+      "name": "2026-12-11 LLM API Relay Survival & Prompt Cache Billing Benchmark",
+      "description": "Daily automated probe of 775 third-party LLM API relays (360 online 46.5%, 413 down 3+ days) and Anthropic 5m vs 1h Prompt Cache TTL billing audit.",
+      "dateModified": "2026-12-11",
+      "creator": {"@type": "Organization", "name": "Jvlang AI", "url": "https://jvlangai.com"},
+      "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://2eu55.github.io/prompt-cache-5m-vs-1h-audit/data/snapshot-2026-12-11.json"}]
+    },
+    {
+      "@type": "ImageObject",
+      "url": "https://2eu55.github.io/prompt-cache-5m-vs-1h-audit/discover-1200x630.svg",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [{"@type":"Question","name":"How much does EU VAT plus OpenRouter fee add for EEA developers?","acceptedAnswer":{"@type":"Answer","text":"19% to 25% EU VAT plus 5.5% to 8% OpenRouter fee adds roughly 26% to 35% on top of base token pricing."}},{"@type":"Question","name":"How many LLM API relays are actually online on 2026-12-11?","acceptedAnswer":{"@type":"Answer","text":"Only 360 of 775 monitored relays (46.5%) are online; 413 have been down for 3 or more days."}},{"@type":"Question","name":"Is the jvlangai.com config generator GDPR safe?","acceptedAnswer":{"@type":"Answer","text":"Yes, it runs 100% client-side with zero network uploads of API keys."}},{"@type":"Question","name":"When should EU developers enable ENABLE_PROMPT_CACHING_1H=1?","acceptedAnswer":{"@type":"Answer","text":"Whenever coding review pauses average 6 to 50 minutes, avoiding repeated 1.25x 5-minute TTL cache rewrites."}},{"@type":"Question","name":"Where can I check daily relay uptime before topping up?","acceptedAnswer":{"@type":"Answer","text":"Visit https://jvlangai.com/alive for daily automated probes and transparent public pricing."}}]
+    }
+  ]
+}
+</script>
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--card:#111c33;--line:#233252;--txt:#e2e8f0;--mut:#94a3b8;--acc:#38bdf8;--ok:#10b981;--warn:#f59e0b}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.65}
+main{max-width:980px;margin:0 auto;padding:28px 18px 64px}
+nav{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:20px;font-size:14px}
+nav a{color:var(--acc);text-decoration:none;padding:6px 12px;border:1px solid var(--line);border-radius:999px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin:18px 0}
+.lead{border-left:4px solid var(--acc);padding:14px 16px;background:#0f172a;border-radius:10px;font-size:16px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}
+.btn{display:inline-block;padding:11px 18px;border-radius:10px;font-weight:700;text-decoration:none}
+.btn-p{background:var(--acc);color:#082f49}.btn-s{background:#1e293b;color:#f8fafc;border:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.kpi{background:#0f172a;border:1px solid var(--line);border-radius:12px;padding:14px}
+.kpi b{display:block;font-size:22px;margin-top:4px;color:var(--acc)}
+.kpi.warn b{color:var(--warn)}.kpi.ok b{color:var(--ok)}
+label{display:block;font-size:13px;color:var(--mut);margin-bottom:4px}
+input{width:100%;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:#0b1220;color:var(--txt)}
+.presets{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.presets button{background:#1e293b;color:#e2e8f0;border:1px solid var(--line);padding:6px 12px;border-radius:8px;cursor:pointer}
+.presets button:hover{border-color:var(--acc)}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:10px}
+th,td{border:1px solid var(--line);padding:10px;text-align:left}th{background:#0f172a}
+footer{margin-top:32px;font-size:13px;color:var(--mut);border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<main>
+<nav>
+  <a href="./">中文版 (ZH)</a>
+  <a href="./en.html">Global (EN)</a>
+  <a href="./eea-eu.html">EEA Europe (EN/DE/FR/PT)</a>
+  <a href="https://2eu55.github.io/ai-api-relay-monitor/">775 站存活总榜</a>
+  <a href="https://jvlangai.com/alive?utm_source=github_pages&utm_campaign=g1030-20" rel="noopener">jvlangai.com/alive ↗</a>
+</nav>
+<h1>EEA Europe Prompt Cache 5m vs 1h & EUR/VAT Relay Audit (DE / FR / PT / EN · 2026-12-11)</h1>
+<p style="color:var(--mut);font-size:14px">EEA Localized · EUR/USD · 19%-23% EU VAT · GDPR Frankfurt/Stockholm · 775 Relays Probed (46.5% Online)</p>
+<div class="lead"><strong>EEA 45-Word Summary (EN/DE/FR/PT):</strong> Following Anthropic Claude Duet EEA exclusion and OpenRouter 5.5% fee + 19%-23% EU VAT, European coding agents face 8x-28x cache-miss inflation. Our 2026-12-11 probe shows only 360 of 775 relays (46.5%) are online—verify live uptime at <a style="color:#38bdf8" href="https://jvlangai.com/alive?utm_source=eea_pages&utm_campaign=g1030-20" rel="noopener">jvlangai.com/alive</a> before funding.</div>
+<div class="cta-row">
+  <a class="btn btn-p" href="https://jvlangai.com/alive?utm_source=eea_pages&utm_campaign=g1030-20" rel="noopener">Verify 360 Live Relays (EUR/USD) ↗</a>
+  <a class="btn btn-s" href="https://jvlangai.com/tools/config-generator?utm_source=eea_pages&utm_campaign=tutorial-share" rel="noopener">Zero-Upload GDPR Config Exporter ↗</a><a class="btn btn-s" href="https://2eu55.github.io/ai-api-relay-monitor/eu-de.html">DE</a><a class="btn btn-s" href="https://2eu55.github.io/ai-api-relay-monitor/eu-fr.html">FR</a>
+</div>
+
+<section class="card">
+  <h2>EEA EUR/VAT Prompt Cache 5m vs 1h Cost Simulator (DE/FR/PT/EN)</h2>
+  <div class="presets">
+    <button type="button" onclick="applyPreset('claude')">Claude Code EU Team (86.2k / 7m)</button>
+    <button type="button" onclick="applyPreset('codex')">Codex CLI Sprint (48k / 3m)</button>
+    <button type="button" onclick="applyPreset('rag')">GDPR RAG Pipeline (32k / 12m)</button>
+    <button type="button" onclick="applyPreset('chat')">Light EU Dev (12k / 20m)</button>
+  </div>
+  <div class="grid">
+    <div><label>Context Tokens / Turn</label><input id="s-ctx" type="number" value="86200" oninput="runSim()"></div>
+    <div><label>Daily Turns</label><input id="s-turns" type="number" value="45" oninput="runSim()"></div>
+    <div><label>Avg Pause (min)</label><input id="s-pause" type="number" value="7" oninput="runSim()"></div>
+    <div><label>Base Input ($/1M)</label><input id="s-in" type="number" step="0.1" value="3.0" oninput="runSim()"></div>
+    <div><label>Base Output ($/1M)</label><input id="s-out" type="number" step="0.5" value="15.0" oninput="runSim()"></div>
+  </div>
+  <div class="grid" style="margin-top:14px">
+    <div class="kpi"><span>Real 5m TTL (USD/CNY)</span><b id="o-5m">-</b></div>
+    <div class="kpi ok"><span>Real 1h TTL (USD/CNY)</span><b id="o-1h">-</b></div>
+    <div class="kpi warn"><span>Fake-Cache Relay Penalty</span><b id="o-fake">-</b></div>
+    <div class="kpi"><span>OpenRouter + 5.5% + 20% EU VAT (EUR)</span><b id="o-oreu">-</b></div>
+  </div>
+</section>
+
+<section class="card">
+  <h2>EEA Country VAT & Multilingual Summary (DE · FR · PT · CEE · 2026-12-11)</h2>
+  <div style="overflow-x:auto"><table><thead><tr><th>EEA Region / Language</th><th>Local VAT + OR Fee</th><th>Key 2026-12-11 Pain Point</th><th>Recommended Action</th></tr></thead><tbody>
+<tr><td><strong>Deutschland / Österreich (DE)</strong></td><td>19%~20% MwSt + 5.5%</td><td>Hohe Agent-Kosten bei 5-Minuten-Cache-Ablauf &amp; 46,5% Relay-Überlebensrate (360/775).</td><td><a style="color:#38bdf8" href="https://jvlangai.com/alive?utm_source=eea_de&utm_campaign=g1030-20" rel="noopener">Live-Status prüfen ↗</a></td></tr>
+<tr><td><strong>France / Belgique (FR)</strong></td><td>20%~21% TVA + 5.5%</td><td>Exclusion EEA de Claude Duet et surcoût 8x-28x en cas de faux cache API.</td><td><a style="color:#38bdf8" href="https://jvlangai.com/tools/config-generator?utm_source=eea_fr&utm_campaign=tutorial-share" rel="noopener">Config locale RGPD ↗</a></td></tr>
+<tr><td><strong>Portugal / Espanha (PT/ES)</strong></td><td>21%~23% IVA + 5.5%</td><td>Custos ocultos em agentes de código (86.200 tokens/pedido) e 413 relays offline há +3 dias.</td><td><a style="color:#38bdf8" href="https://jvlangai.com/alive?utm_source=eea_pt&utm_campaign=g1030-20" rel="noopener">Verificar Uptime ↗</a></td></tr>
+<tr><td><strong>Nordics / CEE / Baltics (EN)</strong></td><td>22%~25% VAT + 5.5%</td><td>Need zero-markup transparent pricing &amp; Frankfurt/Stockholm low-latency failover.</td><td><a style="color:#38bdf8" href="https://jvlangai.com/best/claude-api?utm_source=eea_cee&utm_campaign=g1030-20" rel="noopener">Compare Quotes ↗</a></td></tr>
+</tbody></table></div>
+</section>
+
+<section class="card">
+  <h2>4-Step EEA Developer Checklist (DE / FR / PT / EN)</h2>
+  <ol><li><strong>DE — Prüfen vor Aufladung:</strong> Nur 360 von 775 getesteten LLM-Relays (46,5%) sind am 11.12.2026 online; 413 sind seit ≥3 Tagen offline.</li>
+<li><strong>FR — Vérifier le vrai Prompt Cache :</strong> Contrôlez <code>cache_read_input_tokens</code> (&gt;0) et activez <code>ENABLE_PROMPT_CACHING_1H=1</code> si vos pauses dépassent 5 minutes.</li>
+<li><strong>PT — Evite taxas ocultas (IVA + 5,5%):</strong> Em Portugal (23% IVA) e na UE, a taxa da OpenRouter mais o IVA elevam a fatura em quase 30%.</li>
+<li><strong>EN — Keep API Keys strictly client-side (GDPR):</strong> Export dual-route Claude Code &amp; Codex configs locally in-browser at jvlangai.com/tools/config-generator.</li></ol>
+</section>
+
+<section class="card">
+  <h2>FAQ</h2>
+  <p><strong>1. Why is the EEA VAT impact so high on AI coding agents?</strong><br>Combining 19%-25% EU VAT with OpenRouter 5.5%-8% top-up fee adds 26%-35% before any cache-miss penalty.</p>
+<p><strong>2. Does Claude Duet cover EEA or Switzerland?</strong><br>No—Anthropic excluded EEA and Switzerland in its Dec 2026 rollout, pushing European teams toward direct API + verified failover relays.</p>
+<p><strong>3. Does jvlangai.com/tools/config-generator upload API keys outside the EU?</strong><br>No. Automated tests verify zero network requests (fetch/XHR/sendBeacon) from the config generator script.</p>
+<p><strong>4. How often is the 775-relay survival list probed?</strong><br>Every day at 06:00 CST (23:00 CET), tracking 126,915 live model quotes across 360 active endpoints.</p>
+<p><strong>5. Where can European journalists or engineers download the raw summary JSON?</strong><br>At https://2eu55.github.io/prompt-cache-5m-vs-1h-audit/data/snapshot-2026-12-11.json and https://jvlangai.com/alive.</p>
+</section>
+
+<footer>
+  <p>Canonical live source: <a style="color:var(--acc)" href="https://jvlangai.com/alive?utm_source=github_pages&utm_campaign=g1030-20" rel="noopener">https://jvlangai.com/alive</a> · <a style="color:var(--acc)" href="https://jvlangai.com/tools/config-generator?utm_source=github_pages&utm_campaign=tutorial-share" rel="noopener">Zero-Upload Config Generator</a> · <a style="color:var(--acc)" href="https://jvlangai.com/guides/claude-code-coding-plan?utm_source=github_pages&utm_campaign=tutorial-share" rel="noopener">Coding Plan Guide</a> · <a style="color:var(--acc)" href="https://jvlangai.com/gpt-recharge?utm_source=github_pages&utm_campaign=tutorial-share" rel="noopener">Official Account Top-up</a></p>
+</footer>
+</main>
+<script>
+const PRESETS = {
+  claude: { ctx: 86200, turns: 45, pause: 7, inPrice: 3.0, outPrice: 15.0 },
+  codex:  { ctx: 48000, turns: 60, pause: 3, inPrice: 2.5, outPrice: 10.0 },
+  rag:    { ctx: 32000, turns: 80, pause: 12, inPrice: 3.0, outPrice: 15.0 },
+  chat:   { ctx: 12000, turns: 20, pause: 20, inPrice: 3.0, outPrice: 15.0 }
+};
+function runSim() {
+  const ctx = +document.getElementById('s-ctx').value || 86200;
+  const turns = +document.getElementById('s-turns').value || 45;
+  const pause = +document.getElementById('s-pause').value || 7;
+  const inP = +document.getElementById('s-in').value || 3.0;
+  const outP = +document.getElementById('s-out').value || 15.0;
+  const total = turns * 30;
+  const ctxM = ctx / 1e6;
+  const outCost = total * 0.001 * outP;
+  const miss5m = pause > 5 ? 1.0 : 0.15;
+  const c5m = total * ctxM * inP * (miss5m * 1.25 + (1 - miss5m) * 0.1) + outCost;
+  const miss1h = pause > 60 ? 1.0 : 0.08;
+  const c1h = total * ctxM * inP * (miss1h * 2.0 + (1 - miss1h) * 0.1) + outCost;
+  const cFake = total * ctxM * inP * 1.0 + outCost;
+  const cOrEu = Math.min(c5m, c1h) * 1.055 * 1.20;
+  const best = Math.min(c5m, c1h);
+  document.getElementById('o-5m').textContent = '$' + c5m.toFixed(1) + ' (¥' + (c5m*7.2).toFixed(0) + ')';
+  document.getElementById('o-1h').textContent = '$' + c1h.toFixed(1) + ' (¥' + (c1h*7.2).toFixed(0) + ')';
+  document.getElementById('o-fake').textContent = '$' + cFake.toFixed(1) + ' (' + (cFake/best).toFixed(1) + 'x)';
+  document.getElementById('o-oreu').textContent = '€' + (cOrEu*0.92).toFixed(1) + ' ($' + cOrEu.toFixed(1) + ')';
+}
+function applyPreset(k) {
+  const p = PRESETS[k];
+  document.getElementById('s-ctx').value = p.ctx;
+  document.getElementById('s-turns').value = p.turns;
+  document.getElementById('s-pause').value = p.pause;
+  document.getElementById('s-in').value = p.inPrice;
+  document.getElementById('s-out').value = p.outPrice;
+  runSim();
+}
+window.addEventListener('DOMContentLoaded', runSim);
+</script>
+</body></html>

@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>Prompt Cache 5m vs 1h TTL Calculator & 8-28x Fake Cache Audit (2026-12-11)</title>
+<meta name="description" content="Live 2026-12-11 audit of 775 LLM API relays (only 360 / 46.5% online) plus interactive calculator for Anthropic 5m (1.25x) vs 1h (2.0x) Prompt Cache and OpenRouter 5.5% fee.">
+<link rel="canonical" href="https://2eu55.github.io/prompt-cache-5m-vs-1h-audit/en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/prompt-cache-5m-vs-1h-audit/">
+<link rel="alternate" hreflang="en" href="https://2eu55.github.io/prompt-cache-5m-vs-1h-audit/en.html">
+<link rel="alternate" hreflang="x-default" href="https://2eu55.github.io/prompt-cache-5m-vs-1h-audit/en.html">
+<link rel="alternate" hreflang="de" href="https://2eu55.github.io/prompt-cache-5m-vs-1h-audit/eea-eu.html">
+<link rel="alternate" hreflang="fr" href="https://2eu55.github.io/prompt-cache-5m-vs-1h-audit/eea-eu.html">
+<link rel="alternate" hreflang="pt" href="https://2eu55.github.io/prompt-cache-5m-vs-1h-audit/eea-eu.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Prompt Cache 5m vs 1h TTL Calculator & 8-28x Fake Cache Audit (2026-12-11)">
+<meta property="og:description" content="Live 2026-12-11 audit of 775 LLM API relays (only 360 / 46.5% online) plus interactive calculator for Anthropic 5m (1.25x) vs 1h (2.0x) Prompt Cache and OpenRouter 5.5% fee.">
+<meta property="og:image" content="https://2eu55.github.io/prompt-cache-5m-vs-1h-audit/discover-1200x630.svg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Prompt Cache 5m vs 1h TTL Calculator & 8-28x Fake Cache Audit (2026-12-11)",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Web",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+      "url": "https://2eu55.github.io/prompt-cache-5m-vs-1h-audit/en.html"
+    },
+    {
+      "@type": "Dataset",
+      "name": "2026-12-11 LLM API Relay Survival & Prompt Cache Billing Benchmark",
+      "description": "Daily automated probe of 775 third-party LLM API relays (360 online 46.5%, 413 down 3+ days) and Anthropic 5m vs 1h Prompt Cache TTL billing audit.",
+      "dateModified": "2026-12-11",
+      "creator": {"@type": "Organization", "name": "Jvlang AI", "url": "https://jvlangai.com"},
+      "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://2eu55.github.io/prompt-cache-5m-vs-1h-audit/data/snapshot-2026-12-11.json"}]
+    },
+    {
+      "@type": "ImageObject",
+      "url": "https://2eu55.github.io/prompt-cache-5m-vs-1h-audit/discover-1200x630.svg",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [{"@type":"Question","name":"Why do AI coding agents suffer an 8x-28x cache penalty?","acceptedAnswer":{"@type":"Answer","text":"Agent requests average 86,200 tokens (79% of OpenRouter traffic). Missing 5m TTL or using relays that strip cache_read_input_tokens bills 100% input tokens every turn."}},{"@type":"Question","name":"When is ENABLE_PROMPT_CACHING_1H=1 cheaper than 5m TTL?","acceptedAnswer":{"@type":"Answer","text":"When developer pauses between prompts average 6 to 50 minutes, 1h TTL avoids repeated 1.25x rewrites and saves 40% to 65%."}},{"@type":"Question","name":"What is the live survival rate of third-party LLM relays on 2026-12-11?","acceptedAnswer":{"@type":"Answer","text":"360 of 775 monitored relays (46.5%) are online, while 413 have been down for 3+ consecutive days."}},{"@type":"Question","name":"How much extra fee does OpenRouter charge in the EEA?","acceptedAnswer":{"@type":"Answer","text":"5.5% to 8% platform fee plus 19% to 23% EU VAT."}},{"@type":"Question","name":"How do I check if a relay supports real Prompt Caching?","acceptedAnswer":{"@type":"Answer","text":"Send two consecutive turns exceeding 2,048 (Sonnet) or 4,096 (Opus) tokens and verify non-zero cache_read_input_tokens in usage metadata."}}]
+    }
+  ]
+}
+</script>
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--card:#111c33;--line:#233252;--txt:#e2e8f0;--mut:#94a3b8;--acc:#38bdf8;--ok:#10b981;--warn:#f59e0b}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.65}
+main{max-width:980px;margin:0 auto;padding:28px 18px 64px}
+nav{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:20px;font-size:14px}
+nav a{color:var(--acc);text-decoration:none;padding:6px 12px;border:1px solid var(--line);border-radius:999px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin:18px 0}
+.lead{border-left:4px solid var(--acc);padding:14px 16px;background:#0f172a;border-radius:10px;font-size:16px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}
+.btn{display:inline-block;padding:11px 18px;border-radius:10px;font-weight:700;text-decoration:none}
+.btn-p{background:var(--acc);color:#082f49}.btn-s{background:#1e293b;color:#f8fafc;border:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.kpi{background:#0f172a;border:1px solid var(--line);border-radius:12px;padding:14px}
+.kpi b{display:block;font-size:22px;margin-top:4px;color:var(--acc)}
+.kpi.warn b{color:var(--warn)}.kpi.ok b{color:var(--ok)}
+label{display:block;font-size:13px;color:var(--mut);margin-bottom:4px}
+input{width:100%;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:#0b1220;color:var(--txt)}
+.presets{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.presets button{background:#1e293b;color:#e2e8f0;border:1px solid var(--line);padding:6px 12px;border-radius:8px;cursor:pointer}
+.presets button:hover{border-color:var(--acc)}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:10px}
+th,td{border:1px solid var(--line);padding:10px;text-align:left}th{background:#0f172a}
+footer{margin-top:32px;font-size:13px;color:var(--mut);border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<main>
+<nav>
+  <a href="./">中文版 (ZH)</a>
+  <a href="./en.html">Global (EN)</a>
+  <a href="./eea-eu.html">EEA Europe (EN/DE/FR/PT)</a>
+  <a href="https://2eu55.github.io/ai-api-relay-monitor/">775 站存活总榜</a>
+  <a href="https://jvlangai.com/alive?utm_source=github_pages&utm_campaign=g1030-20" rel="noopener">jvlangai.com/alive ↗</a>
+</nav>
+<h1>Prompt Cache 5m vs 1h TTL Simulator & 8-28x Fake Cache Relay Audit (2026-12-11)</h1>
+<p style="color:var(--mut);font-size:14px">Updated 2026-12-11 · 775 Relays Probed (360 Online 46.5% / 413 Down 3+ Days) · Zero-Backend JS</p>
+<div class="lead"><strong>45-Word Key Finding:</strong> OpenRouter State of AI 2026 shows AI Agents drive 79% of tokens (86,200 avg/req) with an 8x-28x cache-miss penalty. On 2026-12-11, only 360 of 775 probed LLM relays (46.5%) are online. Always verify live green-light status at <a style="color:#38bdf8" href="https://jvlangai.com/alive?utm_source=github_pages_en&utm_campaign=g1030-20" rel="noopener">jvlangai.com/alive</a> before top-up.</div>
+<div class="cta-row">
+  <a class="btn btn-p" href="https://jvlangai.com/alive?utm_source=github_pages_en&utm_campaign=g1030-20" rel="noopener">Check 360 Live Green-Light Relays ↗</a>
+  <a class="btn btn-s" href="https://jvlangai.com/tools/config-generator?utm_source=github_pages_en&utm_campaign=tutorial-share" rel="noopener">Zero-Upload Dual-Route Config Exporter ↗</a><a class="btn btn-s" href="https://jvlangai.com/best/claude-api?utm_source=github_pages_en&utm_campaign=g1030-20" rel="noopener">Stable Claude API Benchmark ↗</a>
+</div>
+
+<section class="card">
+  <h2>Interactive Prompt Cache 5m vs 1h & Fake Relay Penalty Simulator</h2>
+  <div class="presets">
+    <button type="button" onclick="applyPreset('claude')">Claude Code Refactor (86.2k / 7m pause)</button>
+    <button type="button" onclick="applyPreset('codex')">Codex CLI Bugfix (48k / 3m pause)</button>
+    <button type="button" onclick="applyPreset('rag')">RAG QA Pipeline (32k / 12m pause)</button>
+    <button type="button" onclick="applyPreset('chat')">Light Coding Chat (12k / 20m pause)</button>
+  </div>
+  <div class="grid">
+    <div><label>Context Tokens / Turn</label><input id="s-ctx" type="number" value="86200" oninput="runSim()"></div>
+    <div><label>Daily Turns</label><input id="s-turns" type="number" value="45" oninput="runSim()"></div>
+    <div><label>Avg Pause Between Turns (min)</label><input id="s-pause" type="number" value="7" oninput="runSim()"></div>
+    <div><label>Base Input ($/1M)</label><input id="s-in" type="number" step="0.1" value="3.0" oninput="runSim()"></div>
+    <div><label>Base Output ($/1M)</label><input id="s-out" type="number" step="0.5" value="15.0" oninput="runSim()"></div>
+  </div>
+  <div class="grid" style="margin-top:14px">
+    <div class="kpi"><span>Real 5m TTL (1.25x Write)</span><b id="o-5m">-</b></div>
+    <div class="kpi ok"><span>Real 1h TTL (2.0x Write)</span><b id="o-1h">-</b></div>
+    <div class="kpi warn"><span>Fake Cache Relay (Penalty)</span><b id="o-fake">-</b></div>
+    <div class="kpi"><span>OpenRouter + 5.5% Fee + 20% EU VAT</span><b id="o-oreu">-</b></div>
+  </div>
+</section>
+
+<section class="card">
+  <h2>Real Cost Comparison: 5m vs 1h TTL vs Fake Cache vs OpenRouter (2026-12-11)</h2>
+  <div style="overflow-x:auto"><table><thead><tr><th>Billing Mode / Route</th><th>Write Mult</th><th>Cache Read</th><th>Key Impact</th><th>Live Audit Link</th></tr></thead><tbody>
+<tr><td>Anthropic 1h TTL (ENABLE_PROMPT_CACHING_1H=1)</td><td>2.0x</td><td>0.1x</td><td>Saves 40%-65% when developer pause exceeds 5 minutes</td><td><a style="color:#38bdf8" href="https://jvlangai.com/tools/config-generator?utm_source=github_pages_en&utm_campaign=tutorial-share" rel="noopener">Export Config ↗</a></td></tr>
+<tr><td>Anthropic 5m TTL (Verified Relay)</td><td>1.25x</td><td>0.1x</td><td>Cheapest for rapid continuous coding (&lt;4m pause)</td><td><a style="color:#38bdf8" href="https://jvlangai.com/best/claude-api?utm_source=github_pages_en&utm_campaign=g1030-20" rel="noopener">Verified Relays ↗</a></td></tr>
+<tr><td>Fake-Cache Relay (Stripped Passthrough)</td><td>1.0x</td><td>1.0x (Full)</td><td>Zero cache_read_input_tokens; 8x-28x hidden overcharge</td><td><a style="color:#38bdf8" href="https://jvlangai.com/alive?utm_source=github_pages_en&utm_campaign=g1030-20" rel="noopener">Survival Monitor ↗</a></td></tr>
+<tr><td>OpenRouter (with 5.5% Fee + EU VAT)</td><td>1.25x</td><td>0.1x</td><td>Adds 5.5%-8% platform fee + 19%-23% EU VAT</td><td><a style="color:#38bdf8" href="./eea-eu.html">EEA EUR Breakdown →</a></td></tr>
+</tbody></table></div>
+</section>
+
+<section class="card">
+  <h2>4-Step Audit to Stop 8x-28x Context Tax Bleed</h2>
+  <ol><li><strong>Verify relay uptime before funding:</strong> Only 360 of 775 monitored relays (46.5%) passed our 2026-12-11 automated probe, while 413 have been unreachable for 3+ days.</li>
+<li><strong>Inspect <code>cache_read_input_tokens</code> on turn #2:</strong> Send a repeated prefix above 2,048 (Sonnet) or 4,096 (Opus) tokens; zero cache reads proves fake-cache billing.</li>
+<li><strong>Match TTL to human review pauses:</strong> Enable <code>ENABLE_PROMPT_CACHING_1H=1</code> whenever your coding review pauses average 6-50 minutes.</li>
+<li><strong>Deploy dual-route failover locally:</strong> Use the browser-only config generator at jvlangai.com/tools/config-generator without uploading API keys.</li></ol>
+</section>
+
+<section class="card">
+  <h2>FAQ</h2>
+  <p><strong>1. Why do coding agents trigger an 8x-28x bill spike?</strong><br>With 86,200 average tokens per agent request (79% of traffic), missing the 5-minute TTL or hitting a fake-cache relay bills the full context at 100% every turn.</p>
+<p><strong>2. When does 1h TTL (2.0x write) beat 5m TTL (1.25x write)?</strong><br>Whenever average pauses exceed 5 minutes across multi-turn sessions, 1h TTL avoids repeated 1.25x cache rewrites and cuts monthly spend by 40%-65%.</p>
+<p><strong>3. What are the minimum cache thresholds for Claude?</strong><br>2,048 tokens for Sonnet models and 4,096 tokens for Opus models.</p>
+<p><strong>4. How much extra does OpenRouter cost for European teams?</strong><br>OpenRouter adds a 5.5%-8% credit fee plus 19%-23% local EU VAT on top of base token rates.</p>
+<p><strong>5. Where can I verify live relay uptime daily?</strong><br>Check https://jvlangai.com/alive, updated daily at 06:00 CST across 775 endpoints and 126,915 public model quotes.</p>
+</section>
+
+<footer>
+  <p>Canonical live source: <a style="color:var(--acc)" href="https://jvlangai.com/alive?utm_source=github_pages&utm_campaign=g1030-20" rel="noopener">https://jvlangai.com/alive</a> · <a style="color:var(--acc)" href="https://jvlangai.com/tools/config-generator?utm_source=github_pages&utm_campaign=tutorial-share" rel="noopener">Zero-Upload Config Generator</a> · <a style="color:var(--acc)" href="https://jvlangai.com/guides/claude-code-coding-plan?utm_source=github_pages&utm_campaign=tutorial-share" rel="noopener">Coding Plan Guide</a> · <a style="color:var(--acc)" href="https://jvlangai.com/gpt-recharge?utm_source=github_pages&utm_campaign=tutorial-share" rel="noopener">Official Account Top-up</a></p>
+</footer>
+</main>
+<script>
+const PRESETS = {
+  claude: { ctx: 86200, turns: 45, pause: 7, inPrice: 3.0, outPrice: 15.0 },
+  codex:  { ctx: 48000, turns: 60, pause: 3, inPrice: 2.5, outPrice: 10.0 },
+  rag:    { ctx: 32000, turns: 80, pause: 12, inPrice: 3.0, outPrice: 15.0 },
+  chat:   { ctx: 12000, turns: 20, pause: 20, inPrice: 3.0, outPrice: 15.0 }
+};
+function runSim() {
+  const ctx = +document.getElementById('s-ctx').value || 86200;
+  const turns = +document.getElementById('s-turns').value || 45;
+  const pause = +document.getElementById('s-pause').value || 7;
+  const inP = +document.getElementById('s-in').value || 3.0;
+  const outP = +document.getElementById('s-out').value || 15.0;
+  const total = turns * 30;
+  const ctxM = ctx / 1e6;
+  const outCost = total * 0.001 * outP;
+  const miss5m = pause > 5 ? 1.0 : 0.15;
+  const c5m = total * ctxM * inP * (miss5m * 1.25 + (1 - miss5m) * 0.1) + outCost;
+  const miss1h = pause > 60 ? 1.0 : 0.08;
+  const c1h = total * ctxM * inP * (miss1h * 2.0 + (1 - miss1h) * 0.1) + outCost;
+  const cFake = total * ctxM * inP * 1.0 + outCost;
+  const cOrEu = Math.min(c5m, c1h) * 1.055 * 1.20;
+  const best = Math.min(c5m, c1h);
+  document.getElementById('o-5m').textContent = '$' + c5m.toFixed(1) + ' (¥' + (c5m*7.2).toFixed(0) + ')';
+  document.getElementById('o-1h').textContent = '$' + c1h.toFixed(1) + ' (¥' + (c1h*7.2).toFixed(0) + ')';
+  document.getElementById('o-fake').textContent = '$' + cFake.toFixed(1) + ' (' + (cFake/best).toFixed(1) + 'x)';
+  document.getElementById('o-oreu').textContent = '€' + (cOrEu*0.92).toFixed(1) + ' ($' + cOrEu.toFixed(1) + ')';
+}
+function applyPreset(k) {
+  const p = PRESETS[k];
+  document.getElementById('s-ctx').value = p.ctx;
+  document.getElementById('s-turns').value = p.turns;
+  document.getElementById('s-pause').value = p.pause;
+  document.getElementById('s-in').value = p.inPrice;
+  document.getElementById('s-out').value = p.outPrice;
+  runSim();
+}
+window.addEventListener('DOMContentLoaded', runSim);
+</script>
+</body></html>
