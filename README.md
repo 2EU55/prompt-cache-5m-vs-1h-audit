@@ -1,3 +1,6 @@
+<!-- jvlang-wave58-2026-12-12 -->
+> **[2026-12-12 实时同步 · 356/776 活站 (45.9%)]** 刚升级零上传工具：[配置生成器 (Claude Code 解耦 + Codex `wire_api="responses"`)](https://jvlangai.com/tools/config-generator?utm_source=github_readme&utm_campaign=tutorial-share) · [缓存 ROI 验算](https://jvlangai.com/tools/cache-roi-calc?utm_source=github_readme&utm_campaign=tutorial-share) · [倍率真相审计](https://jvlangai.com/tools/relay-rate-auditor?utm_source=github_readme&utm_campaign=tutorial-share) · [GPT-6.2 vs Gemini 4 指南](https://jvlangai.com/guides/gpt-6-2-vs-gemini-4-api-price-comparison?utm_source=github_readme&utm_campaign=tutorial-share) · **不想折腾 API Key / 担心卡网黑卡封号？直达 40 款独享成品号/不上号直充比价 [jvlangai.com/gpt-recharge](https://jvlangai.com/gpt-recharge?utm_source=github_readme&utm_campaign=tutorial-share)（客服微信 `2EU5`）**
+
 # Prompt Cache 5m vs 1h Billing Audit & 8-28x Fake Cache Penalty Benchmark (2026-12-11)
 
 > **45字核心实测结论（2026-12-11）**：OpenRouter 年度报告显示 AI Agent 占全网 Token 的 **79%**、单次均值 **86,200 Token**，未命中或遇中转站假缓存将触发 **8~28 倍**隐形多扣费；同期实测 **775 家**第三方中转站仅 **360 家（46.5%）**在线、**413 家**连续 ≥3 天失联。因每日均有站点失联或改缓存倍率，充值前务必在 **[jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github_repo&utm_campaign=g1030-20)** 核验今日在线绿灯。
