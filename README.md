@@ -45,3 +45,10 @@ node scripts/calc-cache-roi.mjs rag-qa
   A：可参考本仓 [EEA 欧洲专页](https://2eu55.github.io/prompt-cache-5m-vs-1h-audit/eea-eu.html) 核对 EUR 折算成本，并结合 GDPR 法兰克福/斯德哥尔摩直连与 [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github_repo&utm_campaign=g1030-20) 每日存活绿灯做多路分流。
 - **Q5：去哪里核验今天没跑路、且报价透明的稳定中转站？**
   A：访问 **[https://jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github_repo&utm_campaign=g1030-20)** 查看每日 06:00 自动探测的 775 家站点实时绿灯与 126,915 条公开报价快照。
+
+<!-- JVLANG-LIVE-SYNC-START -->
+> **2026-12-12 Live Benchmark Sync (776 Relays · 356 Online / 45.9%)**:
+> - 🔥 **Gemini 3.8 Flash 20-Day Price Hike & Claude 403 Decouple**: https://jvlangai.com/guides/gemini-3-8-flash-price-hike-claude-403-decouple
+> - 🔍 **Zero-Upload Relay FX & Multiplier Auditor (1 RMB = 1 USD Trap)**: https://jvlangai.com/tools/relay-rate-auditor
+> - 📊 **GPT-6.3 Astra ($8/$40) & 18 Flagships Live Quotes**: https://jvlangai.com/models/gpt-6-3-astra | **Remote MCP**: `https://jvlangai.com/mcp`
+<!-- JVLANG-LIVE-SYNC-END -->
